@@ -1,0 +1,6 @@
+{
+  "name": "Payroll Calculator",
+  "description": "A professional offline-first employee payroll and attendance calculator with Material 3 UI, detailed reports, and PDF payslip generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
